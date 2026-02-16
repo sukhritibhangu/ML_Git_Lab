@@ -17,4 +17,9 @@ model.fit(X_train, y_train)
 
 y_pred = model.predict(X_test)
 
+
 print("R2 Score:", r2_score(y_test, y_pred))
+# Future prediction
+prediction = model.predict([[28]])
+print("Predicted value for 28:", prediction[0])
+
